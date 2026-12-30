@@ -1,6 +1,6 @@
 ---
 name: html-seo-audit
-description: "Audits a static HTML page for technical on-page SEO defects (title, description, canonical, robots, viewport, Open Graph, lang, heading order, image alt, anchor text) and returns P0-P2 findings with fixes."
+description: "Audits a static HTML page for technical on-page SEO defects (title, description, canonical, robots, viewport, Open Graph, headings, image alt, anchor text) and returns P0-P2 findings with fixes."
 category: seo
 technologies: [html]
 risk: safe
